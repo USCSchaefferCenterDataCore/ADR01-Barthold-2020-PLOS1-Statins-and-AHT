@@ -1,0 +1,17 @@
+
+  Obs    bene_id  inip2010  insnf2010  inmed2010  inop2010  inhha2010  inhos2010  incar2010  indme2010  inpartd2010  typstr2010
+-----  ---------  --------  ---------  ---------  --------  ---------  ---------  ---------  ---------  -----------  ----------
+    1  S00000001         1          0          1         1          0          0          1          0            1  i-mo--c-p
+    2  S00000002         0          1          1         0          0          0          1          1            1  -sm---cdp
+    3  S00000003         1          1          1         1          1          0          1          1            1  ismoh-cdp
+    4  S00000004         0          0          1         0          0          0          0          0            1  --m-----p
+
+                                                                  The FREQ Procedure
+
+                                        Cumulative    Cumulative
+typstr2010    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+--m-----p             1     25.00            1        25.00
+-sm---cdp             1     25.00            2        50.00
+i-mo--c-p             1     25.00            3        75.00
+ismoh-cdp             1     25.00            4       100.00

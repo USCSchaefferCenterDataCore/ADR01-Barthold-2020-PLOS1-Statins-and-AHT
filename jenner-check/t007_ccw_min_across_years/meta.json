@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_ccw_min_across_years",
+  "source_file": "ccw.sas",
+  "source_blob_sha": "d0c32cfc594df032880393bc08616039349f3199",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "ccw.sas merges restricted CMS Chronic Conditions Warehouse beneficiary summary files (bsf.bsfccYYYY) behind a DUA library. Kept the script's own merge / earliest-onset-across-years logic (min(of ...) across per-year comorbidity dates, plus the year_alzhe derived field) verbatim, driven against a 3-year synthetic per-bene CCW extract instead of bsf.bsfccYYYY."
+}

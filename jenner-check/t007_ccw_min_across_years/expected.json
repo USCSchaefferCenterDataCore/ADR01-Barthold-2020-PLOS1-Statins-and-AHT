@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T21:02:52Z",
+  "_captured_run_id": "r_372a3e7ae846498ba5b70b6454f91bf8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ccw_merged",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

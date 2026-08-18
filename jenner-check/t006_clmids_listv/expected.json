@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T21:02:52Z",
+  "_captured_run_id": "r_79fed462147047c186f84b8cd2a761d3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote claim_flags_2010",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

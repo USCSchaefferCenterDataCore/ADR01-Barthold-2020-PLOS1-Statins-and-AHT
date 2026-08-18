@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sascontents_caller",
+  "source_file": "sascontents.mac",
+  "source_blob_sha": "015e4ef33619e4964f915a77313cc8249ac6c780",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "sascontents.mac is a standalone utility macro (no external library dependency) used across the repo's pipeline (e.g. from extprocs1.mac, clmids.sas) to dump PROC CONTENTS + PROC MEANS via PROC PRINTTO. Called it directly against a small synthetic bene-level dataset, writing the contents listing to a relative path inside the bundle."
+}

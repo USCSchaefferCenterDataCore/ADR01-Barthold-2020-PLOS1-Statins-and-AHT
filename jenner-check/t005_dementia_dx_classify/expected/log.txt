@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 1000.
+NOTE: DATA diag_sample
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote diag_sample (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adrd_dx_sample
+
+
+NOTE: Read 5 rows from diag_sample.
+NOTE: Wrote adrd_dx_sample (4 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=adrd_dx_sample
+
+NOTE: PROC PRINT completed: 4 observations printed, 18 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

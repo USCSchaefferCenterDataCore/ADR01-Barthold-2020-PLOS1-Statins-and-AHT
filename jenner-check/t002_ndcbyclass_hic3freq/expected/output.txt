@@ -1,0 +1,30 @@
+                                                                  The FREQ Procedure
+
+                                           Cumulative    Cumulative
+hic3_desc        Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+ACE INHIBITOR            1    100.00            1       100.00
+                                                                  The FREQ Procedure
+
+                                                           Cumulative    Cumulative
+hic3_desc                        Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------
+BETA BLOCKER,CARDIO-SELECTIVE            1    100.00            1       100.00
+                                                                  The FREQ Procedure
+
+                                               Cumulative    Cumulative
+hic3_desc            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+THIAZIDE DIURETIC            1    100.00            1       100.00
+                                                                  The FREQ Procedure
+
+                                       Cumulative    Cumulative
+hic3_desc    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+BIGUANIDE            1    100.00            1       100.00
+                                                                  The FREQ Procedure
+
+                                                 Cumulative    Cumulative
+ahfs_desc              Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+ANTIDIABETIC AGENTS            4    100.00            4       100.00

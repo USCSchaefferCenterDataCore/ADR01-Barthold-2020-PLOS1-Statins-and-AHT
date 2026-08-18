@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 200.
+NOTE: DATA work.bene_sample
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.bene_sample (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.bene_sample
+
+NOTE: PROC CONTENTS completed: 4 observations, 4 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref ./bene_sample.contents.txt (bene_sample.contents.txt)
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.bene_sample
+Observations:  4
+Variables:     4
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  bene_id   Char     15
+  2  ffs_flag   Num      8
+  3  ptd_flag   Num      8
+  4  age        Num      8
+
+-------------------------------------------------------------------------------
+
+                                                                 The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ ffs_flag        4      0.7500000      0.5000000      0.0000000      1.0000000
+ ptd_flag        4      0.7500000      0.5000000      0.0000000      1.0000000
+ age             4     71.7500000      6.6520673     66.0000000     81.0000000
+ -----------------------------------------------------------------------------
+
+
+NOTE: Read 28 rows from ./bene_sample.contents.txt.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

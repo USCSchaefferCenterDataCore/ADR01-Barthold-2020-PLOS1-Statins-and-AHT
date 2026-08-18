@@ -1,0 +1,42 @@
+
+  Obs  demdx1  demdx2  demdx3  demdx4  demdx5  demdx6  demdx7  demdx8  demdx9    dxtypes  n_ccwdem  n_othdem  n_demdx  dx_max    bene_id  year  claim_id  found
+-----  ------  ------  ------  ------  ------  ------  ------  ------  ------  ---------  --------  --------  -------  ------  ---------  ----  --------  -----
+    1  3310                                                                    A                 1         0        1       1  S00000001  2010  CLM00001      0
+    2  33111   29420                                                            F   U            2         0        2       2  S00000002  2011  CLM00002      0
+    3  2900                                                                        S             1         0        1       1  S00000003  2012  CLM00003      0
+    4  33182   33183                                                                  lm         0         2        2       2  S00000004  2013  CLM00004      0
+
+                                                                  The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+# of CCW dementia dx    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+0                               1     25.00            1        25.00
+1                               2     50.00            3        75.00
+2                               1     25.00            4       100.00
+
+                                                    Cumulative    Cumulative
+# of other dementia dx    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+0                                 3     75.00            3        75.00
+2                                 1     25.00            4       100.00
+
+                                                    Cumulative    Cumulative
+Total # of dementia dx    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+1                                 2     50.00            2        50.00
+2                                 2     50.00            4       100.00
+
+                                                     Cumulative    Cumulative
+# of unique dementia dx    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------
+1                                  2     50.00            2        50.00
+2                                  2     50.00            4       100.00
+
+                                                                     Cumulative    Cumulative
+String summarizing types of dementia dx    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------------------------
+       lm                                          1     25.00            1        25.00
+    S                                              1     25.00            2        50.00
+ F   U                                             1     25.00            3        75.00
+A                                                  1     25.00            4       100.00

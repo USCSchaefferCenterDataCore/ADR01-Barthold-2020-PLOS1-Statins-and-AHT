@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_dementia_dx_classify",
+  "source_file": "dementia_dx.sas",
+  "source_blob_sha": "a4f45880db265b1d4da8a700bad81d4332c83eb8",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "dementia_dx.sas reads restricted CMS Chronic Conditions Data Warehouse diagnosis extracts behind a DUA library. Kept the script's own dementia-subtype classification logic (the SELECT block mapping ICD-9 codes to a dxtypes summary string) and its own published CCW dementia ICD-9 code lists verbatim, driven against a 5-row synthetic diagnosis-code sample instead of the restricted claims extract."
+}

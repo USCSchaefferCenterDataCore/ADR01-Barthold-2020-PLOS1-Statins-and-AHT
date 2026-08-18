@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_geoses_census_region",
+  "source_file": "geoses.sas",
+  "source_blob_sha": "370be244c9db8f41b2b5ac2cc8cafdf730e8daeb",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "geoses.sas builds geographic control variables from restricted CMS Data Use Agreement libraries (bene_geo_YYYY, ACS crosswalks). Kept the script's own fips_state->cen4 (Census region) recode logic verbatim, driven against a 10-row synthetic geography sample covering all 4 census regions plus territories instead of the restricted geo library reads."
+}
