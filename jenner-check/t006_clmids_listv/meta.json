@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_clmids_listv",
+  "source_file": "clmids.sas",
+  "source_blob_sha": "228fa077c019f634fcd489563cd162fec68fa777",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "clmids.sas builds a bene-level claim-type flag file from restricted CMS claim-type libraries behind a DUA library. Kept the script's own %listv helper macro verbatim and its own types06p claim-type list / typstr06p flag-string convention, driven against a small synthetic per-bene claim-type flag sample instead of the restricted claim libraries."
+}

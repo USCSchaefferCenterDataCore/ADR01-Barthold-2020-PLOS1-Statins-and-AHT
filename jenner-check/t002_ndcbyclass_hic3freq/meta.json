@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ndcbyclass_hic3freq",
+  "source_file": "ndcbyclass.sas",
+  "source_blob_sha": "44792125263e07793852d9efcc6108d7c2de4f1f",
+  "source_commit": "4306bc3be49a13cf34077489efed891a2c7c4e0b",
+  "notes": "ndcbyclass.sas reads a restricted First DataBank NDC extract behind a CMS DUA library. Kept the script's own %freq_hic3 / %freq_ahfs macros verbatim, driven against a 10-row synthetic NDC-by-class sample using the same HIC3/AHFS drug-class label strings (ACE INHIBITOR, BETA BLO, THIAZIDE, BIGUANIDE) the original searches for."
+}
